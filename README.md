@@ -238,7 +238,6 @@ tech-career-analytics/
 │       ├── dashboard-mobile.png
 │       └── .gitkeep
 ├── README.md
-├── PENGUMPULAN_TUGAS.md
 └── LAPORAN_TUGAS.md
 ```
 
@@ -249,8 +248,7 @@ tech-career-analytics/
 | `js/main.js` | Fetch dataset, integrasi Jobicy, cache live, agregasi, filter, render KPI, dan konfigurasi Chart.js |
 | `data/ds_salaries.json` | Dataset dasar statis 60 baris |
 | `assets/screenshots/` | Bukti screenshot desktop dan smartphone |
-| `PENGUMPULAN_TUGAS.md` | Berkas ringkas untuk diunggah ke UI pengumpulan tugas |
-| `LAPORAN_TUGAS.md` | Laporan tugas lengkap beserta prompt pengembangan |
+| `LAPORAN_TUGAS.md` | Laporan tugas lengkap (dokumen lokal, dilampirkan terpisah) |
 
 ---
 

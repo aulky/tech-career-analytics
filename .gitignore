@@ -9,4 +9,6 @@ node_modules/
 data/salaries.csv
 data/salaries.json
 
+# Dokumen lokal (tidak dipublikasikan di repository)
 LAPORAN_TUGAS.md
+PENGUMPULAN_TUGAS.md
