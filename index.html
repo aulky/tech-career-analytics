@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dashboard analitik tren gaji dan karier bidang Data Science, AI, dan Machine Learning. Data dasar Kaggle 2020–2025, diperkaya lowongan live dari Jobicy." />
+  <meta name="theme-color" content="#F8FAFC" />
+  <title>DataTech Salary Dashboard — Tren Gaji Data Science, AI &amp; ML</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563EB'/%3E%3Cpath d='M18 44V30M32 44V20M46 44V36' stroke='white' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+  <div class="page-shell">
+    <header class="hero">
+      <p class="eyebrow">Dashboard Analitik Gaji</p>
+      <h1>
+        Analisis Tren Gaji &amp; Karier Bidang
+        <span class="text-accent">Data Science, AI, dan Machine Learning</span>
+      </h1>
+      <p class="hero__subtitle">
+        Telusuri bagaimana tingkat pengalaman, posisi pekerjaan, dan sistem kerja membentuk
+        lanskap kompensasi industri data sejak 2020 hingga lowongan terbaru.
+      </p>
+
+      <div class="hero__meta">
+        <span class="meta-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <ellipse cx="12" cy="5" rx="8" ry="3" />
+            <path d="M4 5v7c0 1.66 3.58 3 8 3s8-1.34 8-3V5M4 12v7c0 1.66 3.58 3 8 3s8-1.34 8-3v-7" />
+          </svg>
+          Dataset: Kaggle + Jobicy Live
+        </span>
+        <span class="meta-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="16" rx="2" />
+            <path d="M8 3v4M16 3v4M3 11h18" />
+          </svg>
+          <span id="periodText">Periode 2020–2025</span>
+        </span>
+        <span class="meta-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 7 12 3 4 7v10l8 4 8-4V7Z" />
+            <path d="m4 7 8 4 8-4M12 11v10" />
+          </svg>
+          <span id="datasetSizeBadge">60 data pekerjaan</span>
+        </span>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- ============ FILTER ============ -->
+      <section class="filter-panel card" aria-labelledby="filter-title">
+        <div class="filter-panel__header">
+          <div class="filter-panel__intro">
+            <span class="icon-tile icon-tile--blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 6h18M6 12h12M10 18h4" />
+              </svg>
+            </span>
+            <div>
+              <h2 id="filter-title">Filter Data</h2>
+              <p>Saring data berdasarkan tahun dan tingkat pengalaman.</p>
+            </div>
+          </div>
+          <p class="result-count" id="resultCount" aria-live="polite">Memuat data…</p>
+        </div>
+
+        <div class="filter-panel__controls">
+          <div class="field">
+            <label for="yearFilter">Tahun</label>
+            <div class="select-wrap">
+              <select id="yearFilter" name="year">
+                <option value="all">Semua Tahun</option>
+                <option value="2020">2020</option>
+                <option value="2021">2021</option>
+                <option value="2022">2022</option>
+                <option value="2023">2023</option>
+                <option value="2024">2024</option>
+                <option value="2025">2025</option>
+              </select>
+              <svg class="select-wrap__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="levelFilter">Tingkat Pengalaman</label>
+            <div class="select-wrap">
+              <select id="levelFilter" name="level">
+                <option value="all">Semua Level</option>
+                <option value="EN">Entry-level (EN)</option>
+                <option value="MI">Mid-level (MI)</option>
+                <option value="SE">Senior-level (SE)</option>
+                <option value="EX">Executive (EX)</option>
+              </select>
+              <svg class="select-wrap__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </div>
+          </div>
+
+          <button type="button" class="btn btn--ghost" id="resetFilter">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+              <path d="M3 3v5h5" />
+            </svg>
+            Reset Filter
+          </button>
+        </div>
+
+        <div class="live-bar" aria-live="polite">
+          <span class="live-dot live-dot--loading" id="liveDot" aria-hidden="true"></span>
+          <p class="live-bar__text" id="liveStatus">Menyiapkan data live…</p>
+          <p class="live-bar__meta" id="liveMeta">Data dasar tetap tampil selama proses berlangsung.</p>
+          <button type="button" class="btn btn--small" id="refreshLive" aria-label="Perbarui data lowongan live dari Jobicy">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12a9 9 0 1 1-2.6-6.4" />
+              <path d="M21 3v6h-6" />
+            </svg>
+            Perbarui Live
+          </button>
+        </div>
+      </section>
+
+      <!-- ============ KPI ============ -->
+      <section class="kpi-grid" aria-label="Ringkasan metrik utama">
+        <article class="card kpi">
+          <div class="kpi__top">
+            <span class="icon-tile icon-tile--blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+                <rect x="2" y="8" width="4" height="12" rx="1" />
+                <rect x="18" y="12" width="4" height="8" rx="1" />
+              </svg>
+            </span>
+          </div>
+          <p class="kpi__label">Total Data Pekerjaan</p>
+          <p class="kpi__value" id="kpiTotal">—</p>
+          <p class="kpi__hint" id="kpiTotalHint">Menunggu dataset dimuat</p>
+        </article>
+
+        <article class="card kpi">
+          <div class="kpi__top">
+            <span class="icon-tile icon-tile--teal" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v10M14.5 9.5c0-1.1-1.1-2-2.5-2s-2.5.9-2.5 2 1.1 1.8 2.5 2.1 2.5 1 2.5 2.1-1.1 2-2.5 2-2.5-.9-2.5-2" />
+              </svg>
+            </span>
+          </div>
+          <p class="kpi__label">Rata-Rata Gaji Tahunan</p>
+          <p class="kpi__value" id="kpiAvg">—</p>
+          <p class="kpi__hint" id="kpiAvgHint">Dari seluruh data terfilter</p>
+        </article>
+
+        <article class="card kpi kpi--wide">
+          <div class="kpi__top">
+            <span class="icon-tile icon-tile--amber" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4Z" />
+                <path d="M7 6H4v2a3 3 0 0 0 3 3M17 6h3v2a3 3 0 0 1-3 3" />
+              </svg>
+            </span>
+          </div>
+          <p class="kpi__label">Posisi Gaji Tertinggi</p>
+          <p class="kpi__value kpi__value--role" id="kpiTopRole">—</p>
+          <p class="kpi__hint" id="kpiTopRoleSalary">Rata-rata gaji posisi tertinggi</p>
+        </article>
+
+        <article class="card kpi">
+          <div class="kpi__top">
+            <span class="icon-tile icon-tile--violet" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="14" rx="2" />
+                <path d="M8 22h8M12 18v4M2 9h20" />
+                <circle cx="17" cy="6.5" r=".6" fill="currentColor" />
+              </svg>
+            </span>
+          </div>
+          <p class="kpi__label">Persentase Full Remote</p>
+          <p class="kpi__value" id="kpiRemote">—</p>
+          <p class="kpi__hint" id="kpiRemoteHint">Proporsi pekerjaan sepenuhnya remote</p>
+        </article>
+      </section>
+
+      <!-- ============ CHARTS ============ -->
+      <section class="chart-grid" aria-label="Analisis gaji">
+        <article class="card chart-card chart-card--line">
+          <div class="card__header">
+            <div>
+              <h2 class="card__title">Tren Rata-Rata Gaji Tahunan</h2>
+              <p class="card__subtitle">Perubahan rata-rata gaji per tahun kerja. Data 2026 berasal dari lowongan live Jobicy.</p>
+            </div>
+          </div>
+
+          <div class="chart-wrapper chart-wrapper--line">
+            <canvas id="salaryTrendChart" role="img" aria-label="Line chart tren rata-rata gaji tahunan dari 2020 sampai tahun terbaru"></canvas>
+            <div class="chart-empty" id="lineEmpty" hidden>
+              <span class="chart-empty__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 3v18h18" /><path d="m7 14 4-4 3 3 5-6" />
+                </svg>
+              </span>
+              <p class="chart-empty__title">Belum ada data</p>
+              <p class="chart-empty__text">Kombinasi filter ini tidak menghasilkan data. Coba ubah atau reset filter.</p>
+            </div>
+            <div class="chart-skeleton" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+
+          <p class="insight" id="lineInsight">
+            <span class="insight__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 17 9 11l4 4 8-8" /><path d="M15 7h6v6" />
+              </svg>
+            </span>
+            <span class="insight__text">Menyiapkan insight tren gaji…</span>
+          </p>
+        </article>
+
+        <article class="card chart-card chart-card--pie">
+          <div class="card__header">
+            <div>
+              <h2 class="card__title">Proporsi Sistem Kerja</h2>
+              <p class="card__subtitle">Remote vs Hybrid vs On-site berdasarkan remote_ratio.</p>
+            </div>
+          </div>
+
+          <div class="chart-wrapper chart-wrapper--pie">
+            <canvas id="workModeChart" role="img" aria-label="Pie chart proporsi sistem kerja remote, hybrid, dan on-site"></canvas>
+            <div class="chart-empty" id="pieEmpty" hidden>
+              <span class="chart-empty__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21.2 15.9A10 10 0 1 1 8.1 2.8" /><path d="M22 12A10 10 0 0 0 12 2v10Z" />
+                </svg>
+              </span>
+              <p class="chart-empty__title">Belum ada data</p>
+              <p class="chart-empty__text">Tidak ada data sistem kerja untuk filter yang dipilih.</p>
+            </div>
+            <div class="chart-skeleton" aria-hidden="true">
+              <span class="chart-skeleton__circle"></span>
+            </div>
+          </div>
+
+          <p class="insight insight--teal" id="pieInsight">
+            <span class="insight__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9" /><path d="M12 3v9l6.4 6.4" />
+              </svg>
+            </span>
+            <span class="insight__text">Menyiapkan insight komposisi kerja…</span>
+          </p>
+        </article>
+
+        <article class="card chart-card chart-card--bar">
+          <div class="card__header">
+            <div>
+              <h2 class="card__title">Rata-Rata Gaji Berdasarkan Posisi Pekerjaan</h2>
+              <p class="card__subtitle">Top 8 job title dengan rata-rata gaji tertinggi, diurutkan menurun.</p>
+            </div>
+          </div>
+
+          <div class="chart-wrapper chart-wrapper--bar">
+            <canvas id="jobSalaryChart" role="img" aria-label="Bar chart perbandingan rata-rata gaji berdasarkan posisi pekerjaan"></canvas>
+            <div class="chart-empty" id="barEmpty" hidden>
+              <span class="chart-empty__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 3v18h18" /><rect x="7" y="11" width="3" height="7" rx="1" /><rect x="12" y="7" width="3" height="11" rx="1" /><rect x="17" y="13" width="3" height="5" rx="1" />
+                </svg>
+              </span>
+              <p class="chart-empty__title">Belum ada data</p>
+              <p class="chart-empty__text">Tidak ada posisi pekerjaan yang cocok dengan filter aktif.</p>
+            </div>
+            <div class="chart-skeleton" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+
+          <p class="insight insight--amber" id="barInsight">
+            <span class="insight__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+              </svg>
+            </span>
+            <span class="insight__text">Menyiapkan insight perbandingan posisi…</span>
+          </p>
+        </article>
+      </section>
+
+      <noscript>
+        <div class="card no-script">
+          JavaScript nonaktif. Aktifkan JavaScript pada browser untuk menampilkan dashboard dan grafik Chart.js.
+        </div>
+      </noscript>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Sumber data:
+        <a href="https://www.kaggle.com/datasets/ruchi798/data-science-job-salaries" target="_blank" rel="noopener noreferrer">Kaggle DS/AI Salaries</a>
+        · Lowongan live:
+        <a href="https://jobicy.com" target="_blank" rel="noopener noreferrer">Jobicy</a>
+      </p>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <span class="toast__icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="9" /><path d="M12 8v4M12 16h.01" />
+      </svg>
+    </span>
+    <span class="toast__text" id="toastText"></span>
+    <button type="button" class="toast__close" id="toastClose" aria-label="Tutup notifikasi">×</button>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
