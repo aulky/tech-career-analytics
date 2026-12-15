@@ -13,10 +13,7 @@ Dashboard visualisasi data berbasis web yang menyajikan tren kompensasi industri
 | Platform | URL | Status |
 |---|---|---|
 | **GitHub Repository** | https://github.com/aulky/tech-career-analytics | Source code lengkap |
-| **Vercel (utama)** | `[GANTI_LINK_VERCEL]` | Ganti dengan URL hasil deploy |
-| **Cloudflare Pages (alternatif)** | `[GANTI_LINK_CLOUDFLARE]` | Opsional |
-
-> **Catatan:** ganti `[GANTI_LINK_VERCEL]` dan `[GANTI_LINK_CLOUDFLARE]` setelah proses deploy selesai. Kedua platform hosting menggunakan arsitektur **static site / zero-build**, sehingga tidak memerlukan konfigurasi build khusus.
+| **Web Dashboard** | https://datatech-salary.aulky.app | Website |
 
 ---
 
@@ -40,11 +37,6 @@ Dashboard visualisasi data berbasis web yang menyajikan tren kompensasi industri
 
 ![Tampilan Dashboard Desktop](assets/screenshots/dashboard-desktop.png)
 
-### Smartphone
-
-<img src="assets/screenshots/dashboard-mobile.png" alt="Tampilan Dashboard Smartphone" width="390" />
-
-Screenshot diambil dari dashboard yang berjalan, menggunakan viewport **1440 px** (desktop) dan **390 px** (smartphone). Bilah live pada screenshot menunjukkan lowongan Jobicy yang berhasil disinkronkan saat pengujian (60 data dasar + 35 live = 95 data).
 
 ---
 
@@ -280,79 +272,7 @@ npx serve .
 
 ---
 
-## 9. Langkah Deployment
-
-### 9.1 Upload ke GitHub
-
-```bash
-git init
-git add .
-git commit -m "feat: add DataTech salary dashboard"
-git branch -M main
-git remote add origin https://github.com/aulky/tech-career-analytics.git
-git push -u origin main
-```
-
-### 9.2 Deploy ke Vercel
-
-1. Masuk ke [vercel.com](https://vercel.com) dan pilih **Add New → Project**.
-2. Import repository GitHub `tech-career-analytics`.
-3. Pada **Framework Preset**, pilih **Other**.
-4. **Build Command** dikosongkan; **Output Directory** diarahkan ke `.` (root) atau dibiarkan default.
-5. Klik **Deploy**. Vercel akan menayangkan situs statis dari `index.html`.
-6. URL produksi: `[GANTI_LINK_VERCEL]`.
-
-### 9.3 Deploy ke Cloudflare Pages
-
-**Metode Git integration:**
-
-1. Buka **Cloudflare Dashboard → Workers & Pages → Create → Pages → Connect to Git**.
-2. Pilih repository yang sama.
-3. Framework preset: **None**.
-4. Build command: kosong.
-5. Build output directory: `/` (root repository).
-6. Klik **Save and Deploy**.
-
-**Metode Direct Upload:**
-
-1. Buka **Pages → Create → Upload assets**.
-2. Upload seluruh isi folder proyek (tanpa folder induk).
-3. URL produksi: `[GANTI_LINK_CLOUDFLARE]`.
-
-### 9.4 Checklist Setelah Deploy
-
-- [ ] Halaman utama terbuka dan data termuat (bukan empty state).
-- [ ] Ketiga grafik tampil dan dapat di-hover.
-- [ ] Filter tahun dan level mengubah KPI serta grafik.
-- [ ] Tombol reset mengembalikan seluruh data aktif.
-- [ ] Bilah live menampilkan status Jobicy; saat API diblokir, dataset dasar tetap tampil.
-- [ ] Layout diuji pada desktop dan smartphone.
-- [ ] URL deploy dan repository dicantumkan pada laporan.
-
----
-
-## 10. Pengujian Responsivitas
-
-| Perangkat | Viewport | Hasil |
-|---|---|---|
-| Desktop | 1440 × 900 | 4 KPI sejajar, line + pie 2 kolom, bar chart full-width |
-| Laptop | 1280 × 800 | Layout tetap rapi, chart tidak terpotong |
-| Tablet | 768 × 1024 | KPI 2 kolom, chart 1 kolom, filter menyesuaikan |
-| Smartphone | 390 × 844 | KPI 1 kolom, filter menumpuk, bar chart horizontal, semua chart terbaca |
-
-Pengujian dilakukan pada Google Chrome. Detail pengujian dan bukti screenshot tersedia pada dokumen `LAPORAN_TUGAS.md` yang dilampirkan terpisah saat pengumpulan.
-
----
-
-## 11. Referensi Laporan
-
-Dokumentasi pengumpulan tugas, identitas mahasiswa, analisis lengkap, bukti pengujian, dan **prompt pengembangan** tersedia pada:
-
-**`LAPORAN_TUGAS.md`** — dokumen terpisah yang dilampirkan saat pengumpulan (tidak dipublikasikan di repository).
-
----
-
-## 12. Teknologi & Kredit
+## 8. Teknologi & Kredit
 
 | Komponen | Teknologi |
 |---|---|
@@ -365,8 +285,3 @@ Dokumentasi pengumpulan tugas, identitas mahasiswa, analisis lengkap, bukti peng
 | Data live | [Jobicy — Public Jobs API](https://jobicy.com/api/jobs) |
 
 ---
-
-<p align="center">
-  Dibuat untuk tugas mata kuliah <strong>Visualisasi Data Berbasis Web</strong>.<br />
-  © 2026 DataTech Analytics.
-</p>

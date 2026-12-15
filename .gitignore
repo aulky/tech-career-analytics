@@ -5,9 +5,6 @@ node_modules/
 .wrangler/
 *.log
 
-# Ekspor mentah Kaggle (dashboard memakai data/ds_salaries.json)
-data/salaries.csv
-data/salaries.json
 
 # Dokumen lokal (tidak dipublikasikan di repository)
 LAPORAN_TUGAS.md
