@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+node_modules/
+.vercel/
+.wrangler/
+*.log
+
+# Ekspor mentah Kaggle (dashboard memakai data/ds_salaries.json)
+data/salaries.csv
+data/salaries.json
+
+LAPORAN_TUGAS.md
