@@ -1,0 +1,482 @@
+[
+  {
+    "work_year": 2020,
+    "experience_level": "SE",
+    "job_title": "Data Scientist",
+    "salary_in_usd": 128200,
+    "remote_ratio": 100,
+    "company_size": "L"
+  },
+  {
+    "work_year": 2020,
+    "experience_level": "MI",
+    "job_title": "Machine Learning Engineer",
+    "salary_in_usd": 105000,
+    "remote_ratio": 100,
+    "company_size": "M"
+  },
+  {
+    "work_year": 2020,
+    "experience_level": "EN",
+    "job_title": "AI Engineer",
+    "salary_in_usd": 77300,
+    "remote_ratio": 0,
+    "company_size": "M"
+  },
+  {
+    "work_year": 2020,
+    "experience_level": "SE",
+    "job_title": "Data Analyst",
+    "salary_in_usd": 84600,
+    "remote_ratio": 100,
+    "company_size": "L"
+  },
+  {
+    "work_year": 2020,
+    "experience_level": "EX",
+    "job_title": "Data Engineer",
+    "salary_in_usd": 153900,
+    "remote_ratio": 50,
+    "company_size": "S"
+  },
+  {
+    "work_year": 2020,
+    "experience_level": "MI",
+    "job_title": "MLOps Engineer",
+    "salary_in_usd": 94800,
+    "remote_ratio": 100,
+    "company_size": "M"
+  },
+  {
+    "work_year": 2020,
+    "experience_level": "SE",
+    "job_title": "BI Analyst",
+    "salary_in_usd": 81700,
+    "remote_ratio": 0,
+    "company_size": "L"
+  },
+  {
+    "work_year": 2020,
+    "experience_level": "EN",
+    "job_title": "Research Scientist",
+    "salary_in_usd": 70200,
+    "remote_ratio": 50,
+    "company_size": "M"
+  },
+  {
+    "work_year": 2020,
+    "experience_level": "MI",
+    "job_title": "Machine Learning Engineer",
+    "salary_in_usd": 96400,
+    "remote_ratio": 100,
+    "company_size": "S"
+  },
+  {
+    "work_year": 2020,
+    "experience_level": "SE",
+    "job_title": "Data Scientist",
+    "salary_in_usd": 132200,
+    "remote_ratio": 100,
+    "company_size": "L"
+  },
+  {
+    "work_year": 2021,
+    "experience_level": "SE",
+    "job_title": "Data Engineer",
+    "salary_in_usd": 123200,
+    "remote_ratio": 100,
+    "company_size": "M"
+  },
+  {
+    "work_year": 2021,
+    "experience_level": "MI",
+    "job_title": "Data Analyst",
+    "salary_in_usd": 66200,
+    "remote_ratio": 0,
+    "company_size": "M"
+  },
+  {
+    "work_year": 2021,
+    "experience_level": "EN",
+    "job_title": "Research Scientist",
+    "salary_in_usd": 87100,
+    "remote_ratio": 100,
+    "company_size": "L"
+  },
+  {
+    "work_year": 2021,
+    "experience_level": "SE",
+    "job_title": "AI Engineer",
+    "salary_in_usd": 132300,
+    "remote_ratio": 50,
+    "company_size": "S"
+  },
+  {
+    "work_year": 2021,
+    "experience_level": "EX",
+    "job_title": "Machine Learning Engineer",
+    "salary_in_usd": 184700,
+    "remote_ratio": 100,
+    "company_size": "M"
+  },
+  {
+    "work_year": 2021,
+    "experience_level": "MI",
+    "job_title": "BI Analyst",
+    "salary_in_usd": 70200,
+    "remote_ratio": 0,
+    "company_size": "L"
+  },
+  {
+    "work_year": 2021,
+    "experience_level": "SE",
+    "job_title": "Data Scientist",
+    "salary_in_usd": 124500,
+    "remote_ratio": 50,
+    "company_size": "M"
+  },
+  {
+    "work_year": 2021,
+    "experience_level": "EN",
+    "job_title": "MLOps Engineer",
+    "salary_in_usd": 67400,
+    "remote_ratio": 100,
+    "company_size": "S"
+  },
+  {
+    "work_year": 2021,
+    "experience_level": "MI",
+    "job_title": "Data Analyst",
+    "salary_in_usd": 72700,
+    "remote_ratio": 100,
+    "company_size": "L"
+  },
+  {
+    "work_year": 2021,
+    "experience_level": "SE",
+    "job_title": "Data Engineer",
+    "salary_in_usd": 132400,
+    "remote_ratio": 100,
+    "company_size": "L"
+  },
+  {
+    "work_year": 2022,
+    "experience_level": "SE",
+    "job_title": "Machine Learning Engineer",
+    "salary_in_usd": 149600,
+    "remote_ratio": 0,
+    "company_size": "M"
+  },
+  {
+    "work_year": 2022,
+    "experience_level": "MI",
+    "job_title": "AI Engineer",
+    "salary_in_usd": 130000,
+    "remote_ratio": 100,
+    "company_size": "L"
+  },
+  {
+    "work_year": 2022,
+    "experience_level": "EN",
+    "job_title": "MLOps Engineer",
+    "salary_in_usd": 76600,
+    "remote_ratio": 50,
+    "company_size": "S"
+  },
+  {
+    "work_year": 2022,
+    "experience_level": "SE",
+    "job_title": "Research Scientist",
+    "salary_in_usd": 139000,
+    "remote_ratio": 100,
+    "company_size": "M"
+  },
+  {
+    "work_year": 2022,
+    "experience_level": "EX",
+    "job_title": "Data Analyst",
+    "salary_in_usd": 130100,
+    "remote_ratio": 0,
+    "company_size": "L"
+  },
+  {
+    "work_year": 2022,
+    "experience_level": "MI",
+    "job_title": "Data Scientist",
+    "salary_in_usd": 107700,
+    "remote_ratio": 50,
+    "company_size": "M"
+  },
+  {
+    "work_year": 2022,
+    "experience_level": "SE",
+    "job_title": "Data Engineer",
+    "salary_in_usd": 111800,
+    "remote_ratio": 100,
+    "company_size": "S"
+  },
+  {
+    "work_year": 2022,
+    "experience_level": "EN",
+    "job_title": "BI Analyst",
+    "salary_in_usd": 54200,
+    "remote_ratio": 100,
+    "company_size": "L"
+  },
+  {
+    "work_year": 2022,
+    "experience_level": "MI",
+    "job_title": "AI Engineer",
+    "salary_in_usd": 143700,
+    "remote_ratio": 100,
+    "company_size": "L"
+  },
+  {
+    "work_year": 2022,
+    "experience_level": "SE",
+    "job_title": "Machine Learning Engineer",
+    "salary_in_usd": 142300,
+    "remote_ratio": 100,
+    "company_size": "M"
+  },
+  {
+    "work_year": 2023,
+    "experience_level": "SE",
+    "job_title": "Data Analyst",
+    "salary_in_usd": 99800,
+    "remote_ratio": 100,
+    "company_size": "L"
+  },
+  {
+    "work_year": 2023,
+    "experience_level": "MI",
+    "job_title": "Research Scientist",
+    "salary_in_usd": 102600,
+    "remote_ratio": 50,
+    "company_size": "S"
+  },
+  {
+    "work_year": 2023,
+    "experience_level": "EN",
+    "job_title": "BI Analyst",
+    "salary_in_usd": 51200,
+    "remote_ratio": 100,
+    "company_size": "M"
+  },
+  {
+    "work_year": 2023,
+    "experience_level": "SE",
+    "job_title": "MLOps Engineer",
+    "salary_in_usd": 156400,
+    "remote_ratio": 0,
+    "company_size": "L"
+  },
+  {
+    "work_year": 2023,
+    "experience_level": "EX",
+    "job_title": "AI Engineer",
+    "salary_in_usd": 229400,
+    "remote_ratio": 50,
+    "company_size": "M"
+  },
+  {
+    "work_year": 2023,
+    "experience_level": "MI",
+    "job_title": "Data Engineer",
+    "salary_in_usd": 103400,
+    "remote_ratio": 100,
+    "company_size": "S"
+  },
+  {
+    "work_year": 2023,
+    "experience_level": "SE",
+    "job_title": "Machine Learning Engineer",
+    "salary_in_usd": 169900,
+    "remote_ratio": 100,
+    "company_size": "L"
+  },
+  {
+    "work_year": 2023,
+    "experience_level": "EN",
+    "job_title": "Data Scientist",
+    "salary_in_usd": 97400,
+    "remote_ratio": 100,
+    "company_size": "L"
+  },
+  {
+    "work_year": 2023,
+    "experience_level": "MI",
+    "job_title": "Research Scientist",
+    "salary_in_usd": 111700,
+    "remote_ratio": 100,
+    "company_size": "M"
+  },
+  {
+    "work_year": 2023,
+    "experience_level": "SE",
+    "job_title": "Data Analyst",
+    "salary_in_usd": 91900,
+    "remote_ratio": 0,
+    "company_size": "M"
+  },
+  {
+    "work_year": 2024,
+    "experience_level": "SE",
+    "job_title": "AI Engineer",
+    "salary_in_usd": 145600,
+    "remote_ratio": 50,
+    "company_size": "S"
+  },
+  {
+    "work_year": 2024,
+    "experience_level": "MI",
+    "job_title": "MLOps Engineer",
+    "salary_in_usd": 122700,
+    "remote_ratio": 100,
+    "company_size": "M"
+  },
+  {
+    "work_year": 2024,
+    "experience_level": "EN",
+    "job_title": "Data Scientist",
+    "salary_in_usd": 104600,
+    "remote_ratio": 0,
+    "company_size": "L"
+  },
+  {
+    "work_year": 2024,
+    "experience_level": "SE",
+    "job_title": "BI Analyst",
+    "salary_in_usd": 86400,
+    "remote_ratio": 50,
+    "company_size": "M"
+  },
+  {
+    "work_year": 2024,
+    "experience_level": "EX",
+    "job_title": "Research Scientist",
+    "salary_in_usd": 203800,
+    "remote_ratio": 100,
+    "company_size": "S"
+  },
+  {
+    "work_year": 2024,
+    "experience_level": "MI",
+    "job_title": "Machine Learning Engineer",
+    "salary_in_usd": 138900,
+    "remote_ratio": 100,
+    "company_size": "L"
+  },
+  {
+    "work_year": 2024,
+    "experience_level": "SE",
+    "job_title": "Data Analyst",
+    "salary_in_usd": 109400,
+    "remote_ratio": 100,
+    "company_size": "L"
+  },
+  {
+    "work_year": 2024,
+    "experience_level": "EN",
+    "job_title": "Data Engineer",
+    "salary_in_usd": 86400,
+    "remote_ratio": 100,
+    "company_size": "M"
+  },
+  {
+    "work_year": 2024,
+    "experience_level": "MI",
+    "job_title": "MLOps Engineer",
+    "salary_in_usd": 117900,
+    "remote_ratio": 0,
+    "company_size": "M"
+  },
+  {
+    "work_year": 2024,
+    "experience_level": "SE",
+    "job_title": "AI Engineer",
+    "salary_in_usd": 194300,
+    "remote_ratio": 100,
+    "company_size": "L"
+  },
+  {
+    "work_year": 2025,
+    "experience_level": "SE",
+    "job_title": "Research Scientist",
+    "salary_in_usd": 161000,
+    "remote_ratio": 100,
+    "company_size": "M"
+  },
+  {
+    "work_year": 2025,
+    "experience_level": "MI",
+    "job_title": "BI Analyst",
+    "salary_in_usd": 87200,
+    "remote_ratio": 0,
+    "company_size": "L"
+  },
+  {
+    "work_year": 2025,
+    "experience_level": "EN",
+    "job_title": "Data Engineer",
+    "salary_in_usd": 87100,
+    "remote_ratio": 50,
+    "company_size": "M"
+  },
+  {
+    "work_year": 2025,
+    "experience_level": "SE",
+    "job_title": "Data Scientist",
+    "salary_in_usd": 146000,
+    "remote_ratio": 100,
+    "company_size": "S"
+  },
+  {
+    "work_year": 2025,
+    "experience_level": "EX",
+    "job_title": "MLOps Engineer",
+    "salary_in_usd": 258700,
+    "remote_ratio": 100,
+    "company_size": "L"
+  },
+  {
+    "work_year": 2025,
+    "experience_level": "MI",
+    "job_title": "Data Analyst",
+    "salary_in_usd": 86600,
+    "remote_ratio": 100,
+    "company_size": "L"
+  },
+  {
+    "work_year": 2025,
+    "experience_level": "SE",
+    "job_title": "AI Engineer",
+    "salary_in_usd": 182500,
+    "remote_ratio": 100,
+    "company_size": "M"
+  },
+  {
+    "work_year": 2025,
+    "experience_level": "EN",
+    "job_title": "Machine Learning Engineer",
+    "salary_in_usd": 98800,
+    "remote_ratio": 0,
+    "company_size": "M"
+  },
+  {
+    "work_year": 2025,
+    "experience_level": "MI",
+    "job_title": "BI Analyst",
+    "salary_in_usd": 85500,
+    "remote_ratio": 100,
+    "company_size": "L"
+  },
+  {
+    "work_year": 2025,
+    "experience_level": "SE",
+    "job_title": "Research Scientist",
+    "salary_in_usd": 155300,
+    "remote_ratio": 50,
+    "company_size": "S"
+  }
+]
