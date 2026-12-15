@@ -1,0 +1,14 @@
+# Jangan publikasikan dokumentasi, data mentah, dan metadata build sebagai aset web.
+.git/
+.wrangler/
+.wrangler-dry/
+.vercel/
+node_modules/
+README.md
+wrangler.jsonc
+.gitignore
+.assetsignore
+LAPORAN_TUGAS.md
+PENGUMPULAN_TUGAS.md
+data/salaries.csv
+data/salaries.json

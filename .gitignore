@@ -9,3 +9,5 @@ node_modules/
 # Dokumen lokal (tidak dipublikasikan di repository)
 LAPORAN_TUGAS.md
 PENGUMPULAN_TUGAS.md
+
+.wrangler-dry/
