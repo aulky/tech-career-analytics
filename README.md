@@ -31,16 +31,7 @@ Dashboard visualisasi data berbasis web yang menyajikan tren kompensasi industri
 
 ---
 
-## 3. Screenshot Tampilan Dashboard
-
-### Desktop
-
-![Tampilan Dashboard Desktop](assets/screenshots/dashboard-desktop.png)
-
-
----
-
-## 4. Sumber dan Deskripsi Dataset
+## 3. Sumber dan Deskripsi Dataset
 
 **Nama dataset dasar:** *Data Science, AI & ML Job Salaries*
 **Sumber dataset dasar:** [Kaggle — Data Science Job Salaries](https://www.kaggle.com/datasets/ruchi798/data-science-job-salaries)
@@ -114,9 +105,9 @@ Data live menambahkan record baru di luar sebaran dasar tersebut. Karena Jobicy 
 
 ---
 
-## 5. Penjelasan Masing-Masing Visualisasi
+## 4. Penjelasan Masing-Masing Visualisasi
 
-### 5.1 Line Chart — Tren Rata-Rata Gaji Tahunan
+### 4.1 Line Chart — Tren Rata-Rata Gaji Tahunan
 
 **Tujuan:** Menampilkan perubahan rata-rata gaji tahunan dari 2020 sampai tahun terbaru.
 
@@ -139,7 +130,7 @@ Data live menambahkan record baru di luar sebaran dasar tersebut. Karena Jobicy 
 
 > Saat data live Jobicy aktif, chart menambahkan titik tahun berjalan (2026 pada pengujian). Titik tersebut berasal dari lowongan remote yang sedang dibuka, sehingga nilainya dapat berubah setiap kali data diperbarui.
 
-### 5.2 Pie Chart — Proporsi Sistem Kerja
+### 4.2 Pie Chart — Proporsi Sistem Kerja
 
 **Tujuan:** Menunjukkan komposisi pekerjaan berdasarkan `remote_ratio`.
 
@@ -159,7 +150,7 @@ Data live menambahkan record baru di luar sebaran dasar tersebut. Karena Jobicy 
 
 > Lowongan live Jobicy seluruhnya remote, sehingga pie chart pada tampilan gabungan akan menunjukkan proporsi remote yang lebih tinggi. Komposisi tetap dihitung ulang setiap kali filter berubah.
 
-### 5.3 Bar Chart — Perbandingan Rata-Rata Gaji per Posisi
+### 4.3 Bar Chart — Perbandingan Rata-Rata Gaji per Posisi
 
 **Tujuan:** Membandingkan rata-rata gaji antar kategori `job_title`.
 
@@ -184,7 +175,7 @@ Data live menambahkan record baru di luar sebaran dasar tersebut. Karena Jobicy 
 
 > Setelah lowongan live ditambahkan, urutan dapat berubah karena lowongan riset dan AI dari Jobicy umumnya menawarkan gaji lebih tinggi. Peringkat pada dashboard selalu dihitung dari data gabungan yang sedang aktif.
 
-### 5.4 Peran Filter Interaktif
+### 4.4 Peran Filter Interaktif
 
 Filter **Tahun** dan **Tingkat Pengalaman** menghitung ulang seluruh KPI serta ketiga grafik secara dinamis. Contoh:
 
@@ -196,7 +187,7 @@ Filter **Tahun** dan **Tingkat Pengalaman** menghitung ulang seluruh KPI serta k
 
 ---
 
-## 6. Fitur Utama
+## 5. Fitur Utama
 
 - **Zero-build architecture** — cukup HTML, CSS, JavaScript, dan JSON statis.
 - **Data live Jobicy** — lowongan bergaji USD ditambahkan ke dataset dasar secara otomatis, dengan cache `localStorage` dan fallback ke data dasar saat offline.
@@ -213,7 +204,7 @@ Filter **Tahun** dan **Tingkat Pengalaman** menghitung ulang seluruh KPI serta k
 
 ---
 
-## 7. Struktur Proyek
+## 6. Struktur Proyek
 
 ```text
 tech-career-analytics/
@@ -244,7 +235,7 @@ tech-career-analytics/
 
 ---
 
-## 8. Cara Menjalankan Secara Lokal
+## 7. Cara Menjalankan Secara Lokal
 
 Karena data dimuat dengan `fetch()`, dashboard **harus dijalankan melalui server lokal**. Membuka `index.html` langsung dengan `file://` akan diblokir oleh kebijakan CORS browser.
 
